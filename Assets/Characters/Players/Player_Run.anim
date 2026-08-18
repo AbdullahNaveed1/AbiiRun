@@ -17,21 +17,55 @@ AnimationClip:
   m_PositionCurves: []
   m_ScaleCurves: []
   m_FloatCurves: []
-  m_PPtrCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 21300000, guid: 1c75f6efa1fee774d8c895012c129ba7, type: 3}
+    - time: 0.1
+      value: {fileID: 21300000, guid: 50efcfb3ba4964a4ebe43b1d7b3d79a2, type: 3}
+    - time: 0.21666667
+      value: {fileID: 21300000, guid: 156be512a70973046b1679d1a66baf8e, type: 3}
+    - time: 0.3
+      value: {fileID: 21300000, guid: da2ba34a909c5cc40901950b6c1c43ba, type: 3}
+    - time: 0.41666666
+      value: {fileID: 21300000, guid: 0e116bcd17c237f45b896eb9d410bbf3, type: 3}
+    - time: 0.51666665
+      value: {fileID: 21300000, guid: 03f5addebad6e3e40865ed4e9ff2a24a, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+    flags: 2
   m_SampleRate: 60
   m_WrapMode: 0
   m_Bounds:
     m_Center: {x: 0, y: 0, z: 0}
     m_Extent: {x: 0, y: 0, z: 0}
   m_ClipBindingConstant:
-    genericBindings: []
-    pptrCurveMapping: []
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    pptrCurveMapping:
+    - {fileID: 21300000, guid: 1c75f6efa1fee774d8c895012c129ba7, type: 3}
+    - {fileID: 21300000, guid: 50efcfb3ba4964a4ebe43b1d7b3d79a2, type: 3}
+    - {fileID: 21300000, guid: 156be512a70973046b1679d1a66baf8e, type: 3}
+    - {fileID: 21300000, guid: da2ba34a909c5cc40901950b6c1c43ba, type: 3}
+    - {fileID: 21300000, guid: 0e116bcd17c237f45b896eb9d410bbf3, type: 3}
+    - {fileID: 21300000, guid: 03f5addebad6e3e40865ed4e9ff2a24a, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 1
+    m_StopTime: 0.5333333
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
